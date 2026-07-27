@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    image: postgres:15-alpine
+    container_name: medvitals_pg
+    environment:
+      POSTGRES_DB: medvitals_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: medvitals
+    ports:
+      - "5433:5432" # Maps host port 5433 to container port 5432
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db/setup.sql:/docker-entrypoint-initdb.d/setup.sql
+
+volumes:
+  postgres_data:

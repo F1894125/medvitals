@@ -14,5 +14,8 @@ db.sqlite3
 logs/
 *.log
 
+build/
+dist/
+
 .DS_Store
 Thumbs.db

@@ -25,7 +25,7 @@ class RegistrationWindow:
         """
         self.root = root
         self.root.title("MedVitals - Staff Registration")
-        self.root.geometry("300x340")
+        self.root.geometry("300x400")
         self.on_success = on_success_callback
         self.on_cancel = on_cancel_callback
 
@@ -111,4 +111,4 @@ class RegistrationWindow:
             self.on_success()
         else:
             logger.error(f"Failed to create new staff member '{username}', registration attempt aborted.")
-            messagebox.showerror("Error", "Registration failed. Please try again.")
+            messagebox.showerror("Error", message)
