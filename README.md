@@ -2,6 +2,25 @@
 
 Desktop application for managing clinic staff, patient records, and appointment schedules. Built with a modular Tkinter GUI and a containerized PostgreSQL database, packaged into a Windows executable with asset management and error handling.
 
+<table style="margin-left:auto; margin-right:auto;">
+    <thead>
+        <tr>
+            <th style="text-align:center;"><b>Login Window</b></th>
+            <th style="text-align:center;"><b>Dashboard</b></th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="text-align:center;">
+                <img src="medvitals_login_window.png" alt="MedVitals Login Window" height="350">
+            </td>
+            <td style="text-align:center;">
+                <img src="medvitals_dashboard.png" alt="MedVitals Dashboard" height="350">
+            </td>
+        </tr>
+    </tbody>
+</table>
+
 ## 🚀 Tech Stack
 
 **Python** - Core programming language.
